@@ -16,3 +16,17 @@ Deck::Deck()
 	}
 	shuffle();
 }
+
+void Deck::shuffle()
+{
+	std::random_device rd;
+	std::mt19937 g(rd());
+	std::shuffle(deck.begin(), deck.end(), g);
+}
+
+Card Deck::draw() {
+	Card top = deck.back();
+	deck.pop_back();
+	return top;
+
+}
