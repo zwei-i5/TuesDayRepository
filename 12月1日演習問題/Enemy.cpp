@@ -22,6 +22,11 @@ int Enemy::GetHp()const
 	return hp;
 }
 
+const string& Enemy::GetName()const
+{
+	return Name;
+}
+
 bool Enemy::IsAlive()
 {
 	if (GetHp() == 0)
@@ -29,4 +34,10 @@ bool Enemy::IsAlive()
 		return false;
 	}
 	return true;
+}
+
+void Enemy::TakeDamage(int damage)
+{
+	hp -= damage;
+	if (hp < 0)hp = 0;
 }

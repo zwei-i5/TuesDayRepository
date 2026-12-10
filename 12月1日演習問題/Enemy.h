@@ -12,6 +12,8 @@ public:
 	~Enemy();
 	void ShowStatus()const;
 	int GetHp()const;
+	const string& GetName()const;
 	bool IsAlive();
+	void TakeDamage(int damage);
 };
 
